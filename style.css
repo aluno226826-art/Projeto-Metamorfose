@@ -315,7 +315,12 @@ button {
 
 .experiencia-seta {
     align-self: flex-end;
-    color: var(--cinzento);
+    width: 9px;
+    height: 9px;
+    border-top: 1px solid var(--cinzento);
+    border-right: 1px solid var(--cinzento);
+    transform: rotate(45deg);
+    display: block;
 }
 
 .laboratorio-grid {
